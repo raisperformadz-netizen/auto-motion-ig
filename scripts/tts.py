@@ -15,7 +15,7 @@ import subprocess
 import sys
 import tempfile
 
-GAP_MS = 140          # pause between lines
+GAP_MS = 90          # pause between lines
 TAIL_MS = 900         # breathing room after the last line
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -75,6 +75,8 @@ def main():
             part = os.path.join(tmp, f"l{i:02d}.mp3")
             words = asyncio.run(synth_line(text, voice, rate, pitch, part))
             dur = ffprobe_ms(part)
+            if words:  # cut the silence Edge TTS leaves at the end of each line
+                dur = min(dur, words[-1]["endMs"] + 220)
             part_files.append((part, dur))
         # map spoken words -> on-screen words (captions may differ from spoken text)
         lines_out.append({

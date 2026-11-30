@@ -2,7 +2,7 @@
   "slug": "ep001-harga-99",
   "title": "Kenapa harga Rp99.000, bukan Rp100.000?",
   "voice": "id-ID-ArdiNeural",
-  "rate": "+8%",
+  "rate": "+12%",
   "handle": "@marketer_karbitan",
   "lines": [
     {"scene": "shop", "say": "Kenapa harga kaos ini sembilan puluh sembilan ribu,", "caption": "Kenapa harga kaos ini Rp99.000,", "emphasis": ["Rp99.000,"]},
