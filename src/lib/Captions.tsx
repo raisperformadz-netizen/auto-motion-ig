@@ -52,9 +52,9 @@ export const Captions: React.FC = () => {
               style={{
                 display: 'inline-block',
                 margin: '0 10px',
-                opacity: on ? 1 : 0,
-                scale: String(on ? pop : 0.6),
-                color: isEm ? C.orange : C.ink,
+                opacity: on ? 1 : 0.28,
+                scale: String(on ? pop : 1),
+                color: on && isEm ? C.orange : C.ink,
                 fontWeight: isEm ? 900 : 800,
                 WebkitTextStroke: '14px ' + C.white,
                 paintOrder: 'stroke fill',

@@ -1,12 +1,12 @@
 {
  "slug": "ep001-harga-99",
- "totalMs": 36435,
- "hasVoice": false,
+ "totalMs": 29127,
+ "hasVoice": true,
  "handle": "@marketer_karbitan",
  "lines": [
   {
    "startMs": 0,
-   "endMs": 3805,
+   "endMs": 2616,
    "scene": "shop",
    "caption": "Kenapa harga kaos ini Rp99.000,",
    "emphasis": [
@@ -15,49 +15,49 @@
    "words": [
     {
      "w": "Kenapa",
-     "startMs": 0,
-     "endMs": 450
+     "startMs": 97,
+     "endMs": 443
     },
     {
      "w": "harga",
-     "startMs": 490,
-     "endMs": 885
+     "startMs": 443,
+     "endMs": 711
     },
     {
      "w": "kaos",
-     "startMs": 925,
-     "endMs": 1265
+     "startMs": 711,
+     "endMs": 934
     },
     {
      "w": "ini",
-     "startMs": 1305,
-     "endMs": 1590
+     "startMs": 934,
+     "endMs": 1191
     },
     {
      "w": "sembilan",
-     "startMs": 1630,
-     "endMs": 2190
+     "startMs": 1191,
+     "endMs": 1515
     },
     {
      "w": "puluh",
-     "startMs": 2230,
-     "endMs": 2625
+     "startMs": 1515,
+     "endMs": 1682
     },
     {
      "w": "sembilan",
-     "startMs": 2665,
-     "endMs": 3225
+     "startMs": 1682,
+     "endMs": 1972
     },
     {
-     "w": "ribu,",
-     "startMs": 3265,
-     "endMs": 3605
+     "w": "ribu",
+     "startMs": 1972,
+     "endMs": 2396
     }
    ]
   },
   {
-   "startMs": 3945,
-   "endMs": 5790,
+   "startMs": 2706,
+   "endMs": 4365,
    "scene": "shop",
    "caption": "bukan Rp100.000 aja?",
    "emphasis": [
@@ -66,29 +66,29 @@
    "words": [
     {
      "w": "bukan",
-     "startMs": 3945,
-     "endMs": 4340
+     "startMs": 2806,
+     "endMs": 3163
     },
     {
      "w": "seratus",
-     "startMs": 4380,
-     "endMs": 4885
+     "startMs": 3163,
+     "endMs": 3498
     },
     {
      "w": "ribu",
-     "startMs": 4925,
-     "endMs": 5265
+     "startMs": 3498,
+     "endMs": 3677
     },
     {
-     "w": "aja?",
-     "startMs": 5305,
-     "endMs": 5590
+     "w": "aja",
+     "startMs": 3677,
+     "endMs": 4145
     }
    ]
   },
   {
-   "startMs": 5930,
-   "endMs": 8260,
+   "startMs": 4455,
+   "endMs": 6647,
    "scene": "shop",
    "caption": "Cuma beda seribu, kok repot?",
    "emphasis": [
@@ -97,34 +97,34 @@
    "words": [
     {
      "w": "Cuma",
-     "startMs": 5930,
-     "endMs": 6270
+     "startMs": 4552,
+     "endMs": 4809
     },
     {
      "w": "beda",
-     "startMs": 6310,
-     "endMs": 6650
+     "startMs": 4809,
+     "endMs": 4988
     },
     {
-     "w": "seribu,",
-     "startMs": 6690,
-     "endMs": 7140
+     "w": "seribu",
+     "startMs": 4988,
+     "endMs": 5546
     },
     {
      "w": "kok",
-     "startMs": 7340,
-     "endMs": 7625
+     "startMs": 5769,
+     "endMs": 5925
     },
     {
-     "w": "repot?",
-     "startMs": 7665,
-     "endMs": 8060
+     "w": "repot",
+     "startMs": 5925,
+     "endMs": 6427
     }
    ]
   },
   {
-   "startMs": 8400,
-   "endMs": 11225,
+   "startMs": 6737,
+   "endMs": 8818,
    "scene": "head",
    "caption": "Sini kita bongkar isi kepala pembeli.",
    "emphasis": [
@@ -133,39 +133,39 @@
    "words": [
     {
      "w": "Sini",
-     "startMs": 8400,
-     "endMs": 8740
+     "startMs": 6834,
+     "endMs": 7158
     },
     {
      "w": "kita",
-     "startMs": 8780,
-     "endMs": 9120
+     "startMs": 7158,
+     "endMs": 7348
     },
     {
      "w": "bongkar",
-     "startMs": 9160,
-     "endMs": 9665
+     "startMs": 7348,
+     "endMs": 7627
     },
     {
      "w": "isi",
-     "startMs": 9705,
-     "endMs": 9990
+     "startMs": 7627,
+     "endMs": 7850
     },
     {
      "w": "kepala",
-     "startMs": 10030,
-     "endMs": 10480
+     "startMs": 7850,
+     "endMs": 8095
     },
     {
-     "w": "pembeli.",
-     "startMs": 10520,
-     "endMs": 11025
+     "w": "pembeli",
+     "startMs": 8095,
+     "endMs": 8598
     }
    ]
   },
   {
-   "startMs": 11365,
-   "endMs": 14565,
+   "startMs": 8908,
+   "endMs": 10957,
    "scene": "scan",
    "caption": "Otak kita baca angka dari kiri ke kanan.",
    "emphasis": [
@@ -174,49 +174,49 @@
    "words": [
     {
      "w": "Otak",
-     "startMs": 11365,
-     "endMs": 11705
+     "startMs": 9007,
+     "endMs": 9263
     },
     {
      "w": "kita",
-     "startMs": 11745,
-     "endMs": 12085
+     "startMs": 9263,
+     "endMs": 9420
     },
     {
      "w": "baca",
-     "startMs": 12125,
-     "endMs": 12465
+     "startMs": 9420,
+     "endMs": 9620
     },
     {
      "w": "angka",
-     "startMs": 12505,
-     "endMs": 12900
+     "startMs": 9620,
+     "endMs": 9866
     },
     {
      "w": "dari",
-     "startMs": 12940,
-     "endMs": 13280
+     "startMs": 9866,
+     "endMs": 10033
     },
     {
      "w": "kiri",
-     "startMs": 13320,
-     "endMs": 13660
+     "startMs": 10033,
+     "endMs": 10212
     },
     {
      "w": "ke",
-     "startMs": 13700,
-     "endMs": 13930
+     "startMs": 10212,
+     "endMs": 10279
     },
     {
-     "w": "kanan.",
-     "startMs": 13970,
-     "endMs": 14365
+     "w": "kanan",
+     "startMs": 10279,
+     "endMs": 10737
     }
    ]
   },
   {
-   "startMs": 14705,
-   "endMs": 17530,
+   "startMs": 11047,
+   "endMs": 13027,
    "scene": "scan",
    "caption": "Begitu lihat angka 9 di depan,",
    "emphasis": [
@@ -225,39 +225,39 @@
    "words": [
     {
      "w": "Begitu",
-     "startMs": 14705,
-     "endMs": 15155
+     "startMs": 11144,
+     "endMs": 11513
     },
     {
      "w": "lihat",
-     "startMs": 15195,
-     "endMs": 15590
+     "startMs": 11513,
+     "endMs": 11736
     },
     {
      "w": "angka",
-     "startMs": 15630,
-     "endMs": 16025
+     "startMs": 11736,
+     "endMs": 11926
     },
     {
      "w": "sembilan",
-     "startMs": 16065,
-     "endMs": 16625
+     "startMs": 11926,
+     "endMs": 12260
     },
     {
      "w": "di",
-     "startMs": 16665,
-     "endMs": 16895
+     "startMs": 12260,
+     "endMs": 12327
     },
     {
-     "w": "depan,",
-     "startMs": 16935,
-     "endMs": 17330
+     "w": "depan",
+     "startMs": 12327,
+     "endMs": 12807
     }
    ]
   },
   {
-   "startMs": 17670,
-   "endMs": 20985,
+   "startMs": 13117,
+   "endMs": 15733,
    "scene": "scan",
    "caption": "otak langsung nyimpulin: masih puluhan ribu.",
    "emphasis": [
@@ -266,39 +266,39 @@
    "words": [
     {
      "w": "otak",
-     "startMs": 17670,
-     "endMs": 18010
+     "startMs": 13214,
+     "endMs": 13471
     },
     {
      "w": "langsung",
-     "startMs": 18050,
-     "endMs": 18610
+     "startMs": 13471,
+     "endMs": 13750
     },
     {
-     "w": "nyimpulin:",
-     "startMs": 18650,
-     "endMs": 19265
+     "w": "nyimpulin",
+     "startMs": 13750,
+     "endMs": 14308
     },
     {
      "w": "masih",
-     "startMs": 19465,
-     "endMs": 19860
+     "startMs": 14531,
+     "endMs": 14821
     },
     {
      "w": "puluhan",
-     "startMs": 19900,
-     "endMs": 20405
+     "startMs": 14821,
+     "endMs": 15100
     },
     {
-     "w": "ribu.",
-     "startMs": 20445,
-     "endMs": 20785
+     "w": "ribu",
+     "startMs": 15101,
+     "endMs": 15513
     }
    ]
   },
   {
-   "startMs": 21125,
-   "endMs": 23515,
+   "startMs": 15823,
+   "endMs": 17602,
    "scene": "scan",
    "caption": "Tapi kalau depannya angka 1,",
    "emphasis": [
@@ -307,34 +307,34 @@
    "words": [
     {
      "w": "Tapi",
-     "startMs": 21125,
-     "endMs": 21465
+     "startMs": 15920,
+     "endMs": 16210
     },
     {
      "w": "kalau",
-     "startMs": 21505,
-     "endMs": 21900
+     "startMs": 16211,
+     "endMs": 16389
     },
     {
      "w": "depannya",
-     "startMs": 21940,
-     "endMs": 22500
+     "startMs": 16389,
+     "endMs": 16713
     },
     {
      "w": "angka",
-     "startMs": 22540,
-     "endMs": 22935
+     "startMs": 16713,
+     "endMs": 16891
     },
     {
-     "w": "satu,",
-     "startMs": 22975,
-     "endMs": 23315
+     "w": "satu",
+     "startMs": 16891,
+     "endMs": 17382
     }
    ]
   },
   {
-   "startMs": 23655,
-   "endMs": 26260,
+   "startMs": 17692,
+   "endMs": 20786,
    "scene": "scan",
    "caption": "rasanya udah ratusan ribu. Mahal!",
    "emphasis": [
@@ -344,34 +344,34 @@
    "words": [
     {
      "w": "rasanya",
-     "startMs": 23655,
-     "endMs": 24160
+     "startMs": 17792,
+     "endMs": 18227
     },
     {
      "w": "udah",
-     "startMs": 24200,
-     "endMs": 24540
+     "startMs": 18227,
+     "endMs": 18406
     },
     {
      "w": "ratusan",
-     "startMs": 24580,
-     "endMs": 25085
+     "startMs": 18406,
+     "endMs": 18741
     },
     {
-     "w": "ribu.",
-     "startMs": 25125,
-     "endMs": 25465
+     "w": "ribu",
+     "startMs": 18741,
+     "endMs": 19165
     },
     {
-     "w": "Mahal!",
-     "startMs": 25665,
-     "endMs": 26060
+     "w": "Mahal",
+     "startMs": 19907,
+     "endMs": 20566
     }
    ]
   },
   {
-   "startMs": 26400,
-   "endMs": 28570,
+   "startMs": 20876,
+   "endMs": 23080,
    "scene": "stamp",
    "caption": "Namanya: Left-Digit Effect.",
    "emphasis": [
@@ -380,30 +380,30 @@
    ],
    "words": [
     {
-     "w": "Namanya,",
-     "startMs": 26400,
-     "endMs": 26905
+     "w": "Namanya",
+     "startMs": 20973,
+     "endMs": 21621
     },
     {
      "w": "left",
-     "startMs": 27105,
-     "endMs": 27445
+     "startMs": 21866,
+     "endMs": 22134
     },
     {
      "w": "digit",
-     "startMs": 27485,
-     "endMs": 27880
+     "startMs": 22134,
+     "endMs": 22435
     },
     {
-     "w": "effect.",
-     "startMs": 27920,
-     "endMs": 28370
+     "w": "effect",
+     "startMs": 22435,
+     "endMs": 22860
     }
    ]
   },
   {
-   "startMs": 28710,
-   "endMs": 31810,
+   "startMs": 23170,
+   "endMs": 25454,
    "scene": "tags",
    "caption": "Makanya harga jarang banget dibikin bulat.",
    "emphasis": [
@@ -412,39 +412,39 @@
    "words": [
     {
      "w": "Makanya",
-     "startMs": 28710,
-     "endMs": 29215
+     "startMs": 23270,
+     "endMs": 23694
     },
     {
      "w": "harga",
-     "startMs": 29255,
-     "endMs": 29650
+     "startMs": 23694,
+     "endMs": 23940
     },
     {
      "w": "jarang",
-     "startMs": 29690,
-     "endMs": 30140
+     "startMs": 23940,
+     "endMs": 24185
     },
     {
      "w": "banget",
-     "startMs": 30180,
-     "endMs": 30630
+     "startMs": 24185,
+     "endMs": 24453
     },
     {
      "w": "dibikin",
-     "startMs": 30670,
-     "endMs": 31175
+     "startMs": 24453,
+     "endMs": 24788
     },
     {
-     "w": "bulat.",
-     "startMs": 31215,
-     "endMs": 31610
+     "w": "bulat",
+     "startMs": 24788,
+     "endMs": 25234
     }
    ]
   },
   {
-   "startMs": 31950,
-   "endMs": 35535,
+   "startMs": 25544,
+   "endMs": 28227,
    "scene": "outro",
    "caption": "Follow, biar nggak gampang kena trik marketing.",
    "emphasis": [
@@ -452,39 +452,39 @@
    ],
    "words": [
     {
-     "w": "Follow,",
-     "startMs": 31950,
-     "endMs": 32400
+     "w": "Follow",
+     "startMs": 25641,
+     "endMs": 26155
     },
     {
      "w": "biar",
-     "startMs": 32600,
-     "endMs": 32940
+     "startMs": 26378,
+     "endMs": 26601
     },
     {
      "w": "nggak",
-     "startMs": 32980,
-     "endMs": 33375
+     "startMs": 26601,
+     "endMs": 26735
     },
     {
      "w": "gampang",
-     "startMs": 33415,
-     "endMs": 33920
+     "startMs": 26735,
+     "endMs": 27036
     },
     {
      "w": "kena",
-     "startMs": 33960,
-     "endMs": 34300
+     "startMs": 27036,
+     "endMs": 27226
     },
     {
      "w": "trik",
-     "startMs": 34340,
-     "endMs": 34680
+     "startMs": 27226,
+     "endMs": 27427
     },
     {
-     "w": "marketing.",
-     "startMs": 34720,
-     "endMs": 35335
+     "w": "marketing",
+     "startMs": 27427,
+     "endMs": 28007
     }
    ]
   }
