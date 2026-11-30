@@ -1,0 +1,24 @@
+{
+  "slug": "ep001-harga-99",
+  "title": "Kenapa harga Rp99.000, bukan Rp100.000?",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+8%",
+  "handle": "@marketer_karbitan",
+  "lines": [
+    {"scene": "shop", "say": "Kenapa harga kaos ini sembilan puluh sembilan ribu,", "caption": "Kenapa harga kaos ini Rp99.000,", "emphasis": ["Rp99.000,"]},
+    {"scene": "shop", "say": "bukan seratus ribu aja?", "caption": "bukan Rp100.000 aja?", "emphasis": ["Rp100.000"]},
+    {"scene": "shop", "say": "Cuma beda seribu, kok repot?", "caption": "Cuma beda seribu, kok repot?", "emphasis": ["seribu,"]},
+    {"scene": "head", "say": "Sini kita bongkar isi kepala pembeli.", "caption": "Sini kita bongkar isi kepala pembeli.", "emphasis": ["bongkar"]},
+    {"scene": "scan", "say": "Otak kita baca angka dari kiri ke kanan.", "caption": "Otak kita baca angka dari kiri ke kanan.", "emphasis": ["kiri"]},
+    {"scene": "scan", "say": "Begitu lihat angka sembilan di depan,", "caption": "Begitu lihat angka 9 di depan,", "emphasis": ["9"]},
+    {"scene": "scan", "say": "otak langsung nyimpulin: masih puluhan ribu.", "caption": "otak langsung nyimpulin: masih puluhan ribu.", "emphasis": ["puluhan"]},
+    {"scene": "scan", "say": "Tapi kalau depannya angka satu,", "caption": "Tapi kalau depannya angka 1,", "emphasis": ["1,"]},
+    {"scene": "scan", "say": "rasanya udah ratusan ribu. Mahal!", "caption": "rasanya udah ratusan ribu. Mahal!", "emphasis": ["ratusan", "Mahal!"]},
+    {"scene": "stamp", "say": "Namanya, left digit effect.", "caption": "Namanya: Left-Digit Effect.", "emphasis": ["Left-Digit", "Effect."]},
+    {"scene": "tags", "say": "Makanya harga jarang banget dibikin bulat.", "caption": "Makanya harga jarang banget dibikin bulat.", "emphasis": ["bulat."]},
+    {"scene": "outro", "say": "Follow, biar nggak gampang kena trik marketing.", "caption": "Follow, biar nggak gampang kena trik marketing.", "emphasis": ["Follow,"]}
+  ],
+  "post": {
+    "caption": "Kenapa harga hampir selalu Rp99.000, bukan Rp100.000? 🤔\n\nOtak kita baca angka dari kiri. Lihat angka 9 di depan, otak langsung menyimpulkan \"masih puluhan ribu\". Padahal bedanya cuma seribu perak. Ini namanya Left-Digit Effect.\n\nKamu paling sering ketemu harga kayak gini di mana? Tulis di komen 👇\n\n#marketing #psikologimarketing #tipsbisnis #jualanonline #strategimarketing"
+  }
+}

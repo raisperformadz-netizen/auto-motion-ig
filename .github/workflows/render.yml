@@ -1,0 +1,75 @@
+name: Render episode
+
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/**", "src/**", "scripts/**", "public/sfx/**"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode slug (file name in episodes/ without .json). Empty = newest."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          pip install -q edge-tts==7.4.1
+          npm ci
+          npx remotion browser ensure
+
+      - name: Pick episode
+        id: ep
+        run: |
+          SLUG="${{ github.event.inputs.episode }}"
+          if [ -z "$SLUG" ]; then SLUG=$(ls episodes/*.json | sort | tail -1 | xargs basename | sed 's/\.json$//'); fi
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          echo "Episode: $SLUG"
+
+      - name: Voice over (Edge TTS)
+        run: |
+          for i in 1 2 3; do python3 scripts/tts.py "episodes/${{ steps.ep.outputs.slug }}.json" && break; sleep 10; done
+          test -f public/episode/voice.mp3
+
+      - name: Render video
+        run: |
+          npx remotion render Episode out/video.mp4 --concurrency=4
+          python3 scripts/cover.py out/video.mp4 out/cover.jpg
+          cp src/data/timing.json out/timing.json
+
+      - name: Publish as release (public URL for Metricool)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ steps.ep.outputs.slug }}"
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" out/video.mp4 out/cover.jpg out/timing.json \
+            --title "$TAG" --notes "Auto-rendered from commit ${{ github.sha }}"
+          echo "VIDEO_URL=https://github.com/${{ github.repository }}/releases/download/$TAG/video.mp4"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.ep.outputs.slug }}
+          path: out/
